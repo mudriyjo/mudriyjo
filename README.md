@@ -1,35 +1,57 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,19,24&height=180&section=header&text=MudriyJo&fontSize=60&fontColor=a9fef7&fontAlignY=38&desc=λ%20LambdaCalc&descSize=22&descAlignY=60&descColor=f8d847" alt="header" width="100%" />
+<img src="./assets/header.svg" alt="MudriyJo · λ LambdaCalc — Rust, Elixir, TypeScript, Terraform, Neovim" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FE428E&center=true&vCenter=true&width=520&lines=Rust+%7C+Go-lang+%7C+Elixir+%7C+TypeScript;Backend+%26+distributed+systems;Functional+programming+enthusiast" alt="Typing SVG" />
-
-</div>
-
----
-
-## 🛠 Tech stack
-
-<div align="center">
-
-![Rust](https://img.shields.io/badge/Rust-141321?style=for-the-badge&logo=rust&logoColor=f8d847)
-![Kotlin](https://img.shields.io/badge/Kotlin-141321?style=for-the-badge&logo=kotlin&logoColor=fe428e)
-![Elixir](https://img.shields.io/badge/Elixir-141321?style=for-the-badge&logo=elixir&logoColor=a9fef7)
-![Haskell](https://img.shields.io/badge/Haskell-141321?style=for-the-badge&logo=haskell&logoColor=f8d847)
-![TypeScript](https://img.shields.io/badge/TypeScript-141321?style=for-the-badge&logo=typescript&logoColor=fe428e)
-![Python](https://img.shields.io/badge/Python-141321?style=for-the-badge&logo=python&logoColor=a9fef7)
-![Terraform](https://img.shields.io/badge/Terraform-141321?style=for-the-badge&logo=terraform&logoColor=a9fef7)
-![Neovim](https://img.shields.io/badge/Neovim-141321?style=for-the-badge&logo=neovim&logoColor=f8d847)
-![Git](https://img.shields.io/badge/Git-141321?style=for-the-badge&logo=git&logoColor=fe428e)
+<p>
+Backend engineer building event-driven services in <b>Rust</b> and <b>Elixir</b>,<br />
+web frontends in <b>TypeScript</b>, cloud infrastructure with <b>Terraform</b> — all from <b>Neovim</b>.
+</p>
 
 </div>
+
+## 🧭 Core stack
+
+<table>
+  <tr>
+    <td width="190" align="center"><img src="https://img.shields.io/badge/Rust-141321?style=for-the-badge&logo=rust&logoColor=f8d847" alt="Rust" /></td>
+    <td>Services &amp; microservices — <code>axum</code>, <code>tonic</code> / gRPC, <code>tokio</code>, <code>sqlx</code>, <code>sea-orm</code>, <code>rdkafka</code>, <code>tracing</code>, OpenAPI via <code>utoipa</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/Elixir-141321?style=for-the-badge&logo=elixir&logoColor=a9fef7" alt="Elixir" /></td>
+    <td>OTP, Phoenix &amp; LiveView, Ash Framework, Ecto / PostgreSQL, GenStage, event sourcing</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/TypeScript-141321?style=for-the-badge&logo=typescript&logoColor=fe428e" alt="TypeScript" /></td>
+    <td>React + Vite, TanStack Query, Zustand, Zod, Tailwind, Vitest &amp; Playwright</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/Terraform-141321?style=for-the-badge&logo=terraform&logoColor=a9fef7" alt="Terraform" /></td>
+    <td>AWS — EKS, VPC, RDS, CloudFront; Vault, Datadog; Kubernetes &amp; Helm on top</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/Neovim-141321?style=for-the-badge&logo=neovim&logoColor=f8d847" alt="Neovim" /></td>
+    <td>Daily driver: Lua config with LSP + Mason, Treesitter, nvim-cmp, rust-tools</td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>also worked with</sub><br />
+  <img src="https://img.shields.io/badge/Kotlin-1d1931?style=flat-square&logo=kotlin&logoColor=a9fef7" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Scala-1d1931?style=flat-square&logo=scala&logoColor=a9fef7" alt="Scala" />
+  <img src="https://img.shields.io/badge/Haskell-1d1931?style=flat-square&logo=haskell&logoColor=a9fef7" alt="Haskell" />
+  <img src="https://img.shields.io/badge/Go-1d1931?style=flat-square&logo=go&logoColor=a9fef7" alt="Go" />
+  <img src="https://img.shields.io/badge/Python-1d1931?style=flat-square&logo=python&logoColor=a9fef7" alt="Python" />
+  <img src="https://img.shields.io/badge/PostgreSQL-1d1931?style=flat-square&logo=postgresql&logoColor=a9fef7" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Kafka-1d1931?style=flat-square&logo=apachekafka&logoColor=a9fef7" alt="Kafka" />
+  <img src="https://img.shields.io/badge/Docker-1d1931?style=flat-square&logo=docker&logoColor=a9fef7" alt="Docker" />
+</p>
 
 ## 📊 GitHub stats
 
 <div align="center">
 
-<img height="180" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=mudriyjo&show_icons=true&theme=radical&count_private=true&hide_border=true" />
-<img height="180" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mudriyjo&layout=compact&theme=radical&hide_border=true&langs_count=8" />
+<img height="180" src="./profile/stats.svg" alt="GitHub stats" />
+<img height="180" src="./profile/top-langs.svg" alt="Top languages" />
 
 </div>
 
@@ -37,21 +59,17 @@
 
 <div align="center">
 
-<a href="https://github.com/mudriyjo/eda-ecommerce"><img alt="eda-ecommerce" src="https://github-readme-stats.vercel.app/api/pin/?username=mudriyjo&repo=eda-ecommerce&theme=radical&hide_border=true" /></a>
-<a href="https://github.com/mudriyjo/helpdesk"><img alt="helpdesk" src="https://github-readme-stats.vercel.app/api/pin/?username=mudriyjo&repo=helpdesk&theme=radical&hide_border=true" /></a>
+<a href="https://github.com/mudriyjo/eda-ecommerce"><img src="./profile/pin-eda-ecommerce.svg" alt="eda-ecommerce" /></a>
+<a href="https://github.com/mudriyjo/helpdesk"><img src="./profile/pin-helpdesk.svg" alt="helpdesk" /></a>
 
-<a href="https://github.com/mudriyjo/rust-service-template"><img alt="rust-service-template" src="https://github-readme-stats.vercel.app/api/pin/?username=mudriyjo&repo=rust-service-template&theme=radical&hide_border=true" /></a>
-<a href="https://github.com/mudriyjo/neovim-config"><img alt="neovim-config" src="https://github-readme-stats.vercel.app/api/pin/?username=mudriyjo&repo=neovim-config&theme=radical&hide_border=true" /></a>
+<a href="https://github.com/mudriyjo/rust-service-template"><img src="./profile/pin-rust-service-template.svg" alt="rust-service-template" /></a>
+<a href="https://github.com/mudriyjo/ash_example"><img src="./profile/pin-ash_example.svg" alt="ash_example" /></a>
 
-<a href="https://github.com/mudriyjo/ash_example"><img alt="ash_example" src="https://github-readme-stats.vercel.app/api/pin/?username=mudriyjo&repo=ash_example&theme=radical&hide_border=true" /></a>
-<a href="https://github.com/mudriyjo/grpc-rust-ms-template"><img alt="grpc-rust-ms-template" src="https://github-readme-stats.vercel.app/api/pin/?username=mudriyjo&repo=grpc-rust-ms-template&theme=radical&hide_border=true" /></a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,19,24&height=100&section=footer" alt="footer" width="100%" />
+<a href="https://github.com/mudriyjo/grpc-rust-ms-template"><img src="./profile/pin-grpc-rust-ms-template.svg" alt="grpc-rust-ms-template" /></a>
+<a href="https://github.com/mudriyjo/neovim-config"><img src="./profile/pin-neovim-config.svg" alt="neovim-config" /></a>
 
 </div>
+
+<br />
+
+<img src="./assets/footer.svg" alt=":wq — thanks for stopping by" width="100%" />
